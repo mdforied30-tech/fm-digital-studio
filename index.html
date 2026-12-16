@@ -695,7 +695,7 @@
     var grid=document.getElementById('postsGrid');if(!grid)return;
     function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
     function fmtDate(d){var dt=new Date(d);return isNaN(dt)?esc(d):dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});}
-    fetch('posts.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    fetch('https://raw.githubusercontent.com/mdforied30-tech/fm-digital-studio/main/posts.json?t='+Date.now(),{cache:'no-store'}).catch(function(){return fetch('posts.json',{cache:'no-cache'});}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
     .then(function(data){
       var posts=(data&&data.posts)||[];
       if(!posts.length){grid.innerHTML='<p class="posts-empty">No updates yet — check back soon.</p>';return;}

@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FM Digital Studio — Short-Form Video Packs for Creators &amp; Local Brands</title>
-<meta name="description" content="We turn podcast episodes, coaching videos and local-business footage into scroll-stopping Shorts, Reels and TikToks — hooks, animated captions, custom covers and a posting calendar. Paid trial: 3 Shorts for $49, delivered in 48–72 hours.">
-<meta property="og:title" content="FM Digital Studio — Short-Form Video Packs">
-<meta property="og:description" content="Your long videos, turned into Shorts people actually stop scrolling for. Paid trial: 3 Shorts for $49.">
+<title>FM Digital Studio — Websites &amp; Digital Presence for Small Businesses &amp; Creators</title>
+<meta name="description" content="Mobile-first business websites, landing pages, social content, thumbnails and blog publishing — built properly, honestly priced. Landing page $99, business website $249, monthly care &amp; content $149/month.">
+<meta property="og:title" content="FM Digital Studio — Websites &amp; Digital Presence">
+<meta property="og:description" content="A professional website your customers can trust — mobile-first, fast, with contact forms and a publish panel. Landing page from $99.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fm-digital-studio.netlify.app/">
-<meta property="og:image" content="https://fm-digital-studio.netlify.app/demos/demo-podcast-cover.jpg">
+<meta property="og:image" content="https://fm-digital-studio.netlify.app/work/site-home.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070b16">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd23f'/%3E%3Cstop offset='1' stop-color='%234cc9f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23070b16'/%3E%3Cpath d='M26 20l20 12-20 12z' fill='url(%23g)'/%3E%3C/svg%3E">
@@ -264,6 +264,21 @@
     .reveal{opacity:1;transform:none}
     .marquee-track{animation:none;flex-wrap:wrap;width:auto}
   }
+
+  /* ---------- Pivot: work / browser mockup ---------- */
+  .browser{position:relative;width:min(560px,92vw);background:#0a0f1f;border:1px solid rgba(190,210,255,.35);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.2deg)}
+  .browser-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line)}
+  .browser-bar i{width:11px;height:11px;border-radius:50%;display:block}
+  .browser-url{margin-left:8px;flex:1;background:rgba(7,11,22,.7);border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:.78rem;padding:5px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .browser img{display:block;width:100%;height:auto}
+  .work-card{text-align:left;overflow:hidden;padding:0}
+  .work-card .work-img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line)}
+  .work-card .work-body{padding:24px}
+  .work-card p{color:var(--muted);font-size:.94rem}
+  .work-card a{color:var(--gold);font-weight:800;text-decoration:none}
+  .work-card a:hover{text-decoration:underline}
+  .addon-note{margin-top:18px;color:var(--muted);font-size:.94rem;border:1px dashed var(--line);border-radius:14px;padding:16px 20px}
+  .addon-note strong{color:var(--text)}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
@@ -276,51 +291,47 @@
       FM&nbsp;<span>Digital Studio</span>
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#demos">Demos</a>
+      <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#process">Process</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="#updates">Updates</a>
-      <a class="btn btn-primary" href="#pricing">Start $49 Trial</a>
+      <a class="btn btn-primary" href="#order">Start a project</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- HERO -->
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">Short-form video studio</span>
-        <h1>Your long videos, turned into Shorts people actually <span class="grad-text">stop scrolling</span> for.</h1>
-        <p class="lead">We edit podcast episodes, coaching videos and local-business footage into Shorts, Reels and TikToks with strong hooks, animated captions and custom covers — delivered on a posting calendar, every month.</p>
+        <span class="eyebrow">Websites &amp; digital presence studio</span>
+        <h1>A professional website your customers can <span class="grad-text">actually trust.</span></h1>
+        <p class="lead">We build mobile-first business websites and landing pages with contact &amp; order forms, a publish panel for your own updates, and honest free-hosting setup — plus the social content, thumbnails and articles that keep your presence alive.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="#pricing"><span>Start with a paid trial — 3 Shorts for $49<small>No long contract. See the quality first.</small></span></a>
-          <a class="btn btn-ghost" href="#demos">▶&nbsp; Watch demos</a>
+          <a class="btn btn-primary" href="#pricing"><span>See packages — landing page from $99<small>50% advance. No long contract.</small></span></a>
+          <a class="btn btn-ghost" href="#work">See our work</a>
         </div>
         <ul class="trust-chips">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>48–72h trial delivery</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 12h6M7 15.5h10"/></svg>Animated captions included</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.4" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Mobile-first, fast loading</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2.4" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>You can publish updates yourself</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>2 revision rounds</li>
         </ul>
-        <p class="hero-note">Bangladesh-based studio working with clients in the USA, UK, Canada &amp; Australia.</p>
+        <p class="hero-note">Bangladesh-based studio working with clients in the USA, UK, Canada &amp; Australia. This very site is our proof — designed, built and published by us.</p>
       </div>
-      <div class="hero-visual" aria-label="Demo Short playing in a phone frame">
-        <div class="phone">
-          <video id="heroVideo" autoplay muted loop playsinline preload="metadata"
-                 poster="demos/demo-podcast-cover.jpg"
-                 aria-label="Demo project: podcast clip edited into a Short with hook text and animated captions">
-            <source src="demos/demo-podcast-short.mp4" type="video/mp4">
-          </video>
+      <div class="hero-visual" aria-label="Screenshot of the FM Digital Studio website in a browser frame">
+        <div class="browser">
+          <div class="browser-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="browser-url">fm-digital-studio.netlify.app</span></div>
+          <img src="work/site-home.png" alt="FM Digital Studio website homepage — our own live site, built by the studio">
         </div>
         <div class="float-badge badge-a">
           <span class="dot" style="background:rgba(255,210,63,.16)"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.4" stroke-linecap="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5z" stroke-linejoin="round"/></svg></span>
-          <span>Hook in 2 seconds<small>Before the swipe</small></span>
+          <span>Live in days, not months<small>Clear delivery dates</small></span>
         </div>
         <div class="float-badge badge-b">
-          <span class="dot" style="background:rgba(76,201,240,.16)"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 12h6M7 15.5h10"/></svg></span>
-          <span>Captions on mute<small>Word-synced, readable</small></span>
+          <span class="dot" style="background:rgba(76,201,240,.16)"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg></span>
+          <span>Forms that reach your inbox<small>Enquiries, not spam</small></span>
         </div>
       </div>
     </div>
@@ -328,216 +339,172 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>Podcast Clips <i></i></span><span>YouTube Shorts <i></i></span><span>Instagram Reels <i></i></span>
-      <span>TikTok <i></i></span><span>Animated Captions <i></i></span><span>Custom Covers <i></i></span>
-      <span>Posting Calendar <i></i></span><span>Hooks That Hold <i></i></span>
+      <span>Business Websites <i></i></span><span>Landing Pages <i></i></span><span>Contact &amp; Order Forms <i></i></span>
+      <span>Publish Panel <i></i></span><span>Social Content <i></i></span><span>YouTube Thumbnails <i></i></span>
+      <span>Blog Articles <i></i></span><span>SEO Basics <i></i></span>
     </div>
   </div>
 
-  <!-- WHO IT'S FOR -->
   <section id="who">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="kicker">Who it's for</p>
-        <h2>Good content, no time to clip it? <span class="grad-text">That's exactly our job.</span></h2>
-        <p class="sub">Podcasters, coaches, realtors, clinics, restaurants and online brands who have valuable footage but post inconsistently — or with weak hooks and no captions.</p>
+        <h2>No website, or one you're embarrassed to share? <span class="grad-text">That's exactly our job.</span></h2>
+        <p class="sub">Small businesses, coaches, realtors, clinics, restaurants and creators who need a clean online home — and content that keeps it alive — without agency prices.</p>
       </div>
       <div class="grid grid-4">
-        <article class="card reveal">
-          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
-          <h3>Podcasters &amp; creators</h3>
-          <p>Your best 30 seconds are buried inside a 60-minute episode. We find them, hook them and caption them.</p>
-        </article>
-        <article class="card reveal d1">
-          <div class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
-          <h3>Coaches &amp; consultants</h3>
-          <p>Teach one sharp idea per Short. Build authority and a steady funnel toward your offer.</p>
-        </article>
-        <article class="card reveal d2">
-          <div class="icon-box violet"><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></div>
-          <h3>Realtors</h3>
-          <p>Listings, tours and open-house invites as vertical video your neighbourhood actually watches.</p>
-        </article>
-        <article class="card reveal d3">
-          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v11h16V10"/><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5c0 1.9-1.6 3.5-3.5 3.5-1 0-1.9-.4-2.5-1.1-.6.7-1.5 1.1-2.5 1.1S10.6 9.6 10 8.9C9.4 9.6 8.5 10 7.5 10 5.6 10 4 8.4 4 6.5z"/></svg></div>
-          <h3>Local brands</h3>
-          <p>Clinics, restaurants and services: offers, reviews and behind-the-scenes clips that bring people in.</p>
-        </article>
+        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v11h16V10"/><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5c0 1.9-1.6 3.5-3.5 3.5-1 0-1.9-.4-2.5-1.1-.6.7-1.5 1.1-2.5 1.1S10.6 9.6 10 8.9C9.4 9.6 8.5 10 7.5 10 5.6 10 4 8.4 4 6.5z"/></svg></div>
+          <h3>Local businesses</h3><p>Clinics, restaurants, salons and services: services, prices, photos and a booking/enquiry form customers can use from their phone.</p></article>
+        <article class="card reveal d1"><div class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+          <h3>Coaches &amp; consultants</h3><p>One clear page for your offer, your story and your booking form — so social followers become enquiries.</p></article>
+        <article class="card reveal d2"><div class="icon-box violet"><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></div>
+          <h3>Realtors</h3><p>Listing pages, agent profile and lead forms you can update yourself when a property sells.</p></article>
+        <article class="card reveal d3"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+          <h3>Creators &amp; podcasters</h3><p>A home for your show, episodes and sponsors — plus thumbnails and articles that support every upload.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- DEMOS -->
-  <section class="demos" id="demos">
+  <section class="demos" id="work">
     <div class="wrap">
       <div class="sec-head center reveal">
-        <p class="kicker">Demo work</p>
-        <h2>See the edit style <span class="grad-text">before you pay a cent more</span></h2>
-        <p class="sub">Three niches, three hooks. Tap play — captions, covers and pacing are exactly what your trial includes.</p>
+        <p class="kicker">Our work</p>
+        <h2>Proof you can click, <span class="grad-text">not promises</span></h2>
+        <p class="sub">Everything below is real and live — our own projects, honestly labelled. No invented clients, no fake results.</p>
       </div>
       <div class="grid grid-3">
-        <article class="demo-card reveal">
-          <div class="demo-phone">
-            <video controls playsinline preload="metadata" poster="demos/demo-podcast-cover.jpg"
-                   aria-label="Demo project video: podcast clip turned into a Short">
-              <source src="demos/demo-podcast-short.mp4" type="video/mp4">
-            </video>
-          </div>
-          <span class="demo-tag">Demo project</span>
-          <h3>Podcast clip → Short</h3>
-          <p>Hook-first edit with English voiceover, word-synced captions, music and sound design.</p>
+        <article class="card work-card reveal">
+          <img class="work-img" src="work/site-home.png" alt="FM Digital Studio homepage screenshot" loading="lazy">
+          <div class="work-body"><span class="demo-tag">Our own live site</span>
+          <h3>This website</h3>
+          <p>Designed and built by the studio: premium dark design, mobile-first, order form with email notifications, free hosting on Netlify + GitHub.</p>
+          <p style="margin-top:10px"><a href="https://fm-digital-studio.netlify.app/" target="_blank" rel="noopener">Visit live site →</a></p></div>
         </article>
-        <article class="demo-card reveal d1">
-          <div class="demo-phone">
-            <video controls playsinline preload="metadata" poster="demos/demo-realtor-cover.jpg"
-                   aria-label="Demo project video: realtor listing Reel">
-              <source src="demos/demo-realtor-reel.mp4" type="video/mp4">
-            </video>
-          </div>
-          <span class="demo-tag">Demo project</span>
-          <h3>Realtor listing Reel</h3>
-          <p>Listing highlights with animated stat chips, warm voiceover and a call-to-action end card.</p>
+        <article class="card work-card reveal d1">
+          <img class="work-img" src="work/admin-panel.png" alt="Latest updates section and order form screenshot" loading="lazy">
+          <div class="work-body"><span class="demo-tag">Built-in publish system</span>
+          <h3>Updates + admin panel</h3>
+          <p>Publish news and offers yourself from a simple admin panel — no developer needed, no extra hosting cost. The form beside it sends enquiries straight to email.</p>
+          <p style="margin-top:10px"><a href="#updates">See it working below →</a></p></div>
         </article>
-        <article class="demo-card reveal d2">
-          <div class="demo-phone">
-            <video controls playsinline preload="metadata" poster="demos/demo-coach-cover.jpg"
-                   aria-label="Demo project video: coach tip Short">
-              <source src="demos/demo-coach-short.mp4" type="video/mp4">
-            </video>
-          </div>
-          <span class="demo-tag">Demo project</span>
-          <h3>Coach tip Short</h3>
-          <p>One sharp idea, warm natural voiceover, animated framework checklist and bold captions.</p>
+        <article class="card work-card reveal d2">
+          <img class="work-img" src="demos/demo-coach-cover.jpg" alt="Thumbnail design sample with bold hook text" loading="lazy">
+          <div class="work-body"><span class="demo-tag">Design sample</span>
+          <h3>Thumbnail &amp; cover design</h3>
+          <p>Bold, readable thumbnail and cover design for YouTube and social — hook text that survives small phone screens.</p></div>
         </article>
       </div>
-      <p class="honest-note reveal"><strong>Honest note:</strong> these are demo projects we produced to show our editing style — not paid client work, and we will never claim otherwise. Demo voiceovers and hero visuals are AI-generated; your project uses your own footage. Demo music: “Carefree” by Kevin MacLeod (CC BY 4.0).</p>
+      <p class="honest-note reveal"><strong>Honest note:</strong> we are a new studio. The projects above are our own, labelled as such — we will never present demo or own work as paid client work. We also run <strong>ToolStack Daily</strong>, our own tech blog with daily articles, as proof of our writing and publishing workflow. Your project becomes our next case study, with your permission.</p>
     </div>
   </section>
 
-  <!-- SERVICES -->
   <section id="services">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="kicker">What you get</p>
-        <h2>One hero service, done properly. <span class="grad-text">Everything else when you're ready.</span></h2>
+        <p class="kicker">What we do properly</p>
+        <h2>Four services, done professionally. <span class="grad-text">Nothing we can't deliver well.</span></h2>
       </div>
       <div class="service-hero">
         <article class="service-main reveal">
           <span class="demo-tag">Core service</span>
-          <h3>Short-form video editing</h3>
-          <p>Send raw clips or episode links. We return posting-ready vertical videos — edited for the first two seconds, captioned for mute viewing, and covered for the profile grid.</p>
+          <h3>Business websites &amp; landing pages</h3>
+          <p>A fast, mobile-first site that makes your business look established — built, published and handed over with simple instructions.</p>
           <ul class="check-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Scroll-stopping hook text in the first 2 seconds</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Animated, word-synced captions checked for spelling</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Custom cover for every video</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Caption text, hashtags and a posting calendar</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>1080×1920, tested on phone and desktop</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Mobile-first design, tested on phone and desktop</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact / order / booking forms with email notifications</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Publish panel option — post updates yourself, free</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SEO basics: titles, descriptions, share previews, sitemap-ready</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free hosting setup (GitHub + Netlify) explained honestly</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Spelling, links and layout checked before delivery</li>
           </ul>
         </article>
         <div class="service-side">
-          <article class="card reveal d1">
-            <h3>Also available after your trial</h3>
-            <p>Once the editing style fits, add the pieces that turn clips into a channel — quoted per project, no lock-in.</p>
-          </article>
-          <article class="card reveal d2">
-            <h3>Quality checks, every delivery</h3>
-            <p>Spelling, caption sync, audio levels, links, brand colours and copyright-safe assets — checked before files reach you.</p>
-          </article>
+          <article class="card reveal d1"><h3>Social media content &amp; management</h3>
+            <p>Post designs, captions and a monthly content calendar, scheduled consistently across your platforms.</p></article>
+          <article class="card reveal d2"><h3>Quality checks, every delivery</h3>
+            <p>Mobile view, spelling, links, form delivery and share previews — verified live before we call it done.</p></article>
         </div>
       </div>
       <div class="upsell-grid">
-        <article class="card reveal">
-          <div class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#4cc9f0"/></svg></div>
-          <h3>Social media management</h3>
-          <p>Posting, captions and a monthly content rhythm across your platforms.</p>
-        </article>
-        <article class="card reveal d1">
-          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="#ffd23f" stroke="none"/></svg></div>
-          <h3>YouTube channel management</h3>
-          <p>Uploads, titles, thumbnails and Shorts funnel for your long videos.</p>
-        </article>
-        <article class="card reveal d2">
-          <div class="icon-box violet"><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg></div>
-          <h3>Websites &amp; landing pages</h3>
-          <p>Fast, mobile-first pages that turn viewers into enquiries.</p>
-        </article>
-        <article class="card reveal d3">
-          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.3L20 9.3l-4.2 3.9 1.1 5.8L12 16.2 7.1 19l1.1-5.8L4 9.3l5.8-1z"/></svg></div>
-          <h3>Branding &amp; design</h3>
-          <p>Logo, colours, thumbnail system and social templates that match.</p>
-        </article>
+        <article class="card reveal"><div class="icon-box violet"><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg></div>
+          <h3>Websites &amp; landing pages</h3><p>Business sites, offer pages and lead forms that turn visitors into enquiries.</p></article>
+        <article class="card reveal d1"><div class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#4cc9f0"/></svg></div>
+          <h3>Social content &amp; management</h3><p>Designs, captions, calendar and scheduling — a steady presence without daily effort.</p></article>
+        <article class="card reveal d2"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.3L20 9.3l-4.2 3.9 1.1 5.8L12 16.2 7.1 19l1.1-5.8L4 9.3l5.8-1z"/></svg></div>
+          <h3>Thumbnails &amp; branding</h3><p>YouTube thumbnails, logo, colours and social templates that match across platforms.</p></article>
+        <article class="card reveal d3"><div class="icon-box cyan"><svg viewBox="0 0 24 24" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>Blog &amp; article publishing</h3><p>SEO articles written, formatted and published to your site or blog on schedule.</p></article>
       </div>
+      <p class="addon-note reveal"><strong>Honest add-on:</strong> we can also make simple captioned Shorts from footage you provide. Premium video editing is <strong>not</strong> our specialty, so we don't sell it as one — if you need that level, we'll tell you plainly.</p>
     </div>
   </section>
 
-  <!-- PROCESS -->
   <section id="process" style="padding-top:8px">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="kicker">Process</p>
-        <h2>From raw clip to posted Short, <span class="grad-text">in four simple steps</span></h2>
+        <h2>From first message to live site, <span class="grad-text">in four simple steps</span></h2>
       </div>
       <div class="steps">
-        <article class="step reveal"><h3>Send your clips</h3><p>Share raw footage or episode links, plus your logo and colours if you have them.</p></article>
-        <article class="step reveal d1"><h3>We edit</h3><p>Hooks, cuts, captions and covers — checked for spelling, sync and mobile viewing.</p></article>
-        <article class="step reveal d2"><h3>You approve</h3><p>Review the previews and request changes. Two revision rounds are included.</p></article>
-        <article class="step reveal d3"><h3>You post &amp; grow</h3><p>Post on the calendar we provide — or upgrade and we handle posting too.</p></article>
+        <article class="step reveal"><h3>Tell us about your business</h3><p>Send the form below: what you sell, who it's for, and any logo, photos or text you already have.</p></article>
+        <article class="step reveal d1"><h3>We design &amp; build</h3><p>You get a live preview link to check on your own phone before anything is final.</p></article>
+        <article class="step reveal d2"><h3>You approve</h3><p>Request changes — two revision rounds are included in every package.</p></article>
+        <article class="step reveal d3"><h3>Live &amp; handed over</h3><p>We publish, verify forms and links live, and show you how to post updates yourself.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- PRICING -->
   <section id="pricing" style="padding-top:8px">
     <div class="wrap">
       <div class="sec-head center reveal">
         <p class="kicker">Pricing</p>
-        <h2>Simple pricing. <span class="grad-text">Start small, scale when it works.</span></h2>
-        <p class="sub">50% to start, 50% on delivery. Two revision rounds in every package. No long contract.</p>
+        <h2>Simple pricing. <span class="grad-text">Start small, grow when it works.</span></h2>
+        <p class="sub">50% advance to start, 50% when you approve the live site. Two revision rounds included. No long contract.</p>
       </div>
       <div class="price-grid">
         <article class="price-card reveal">
-          <h3>Paid Trial</h3>
-          <p class="for">Judge us on your own footage</p>
-          <p class="price">$49</p>
+          <h3>Landing Page</h3><p class="for">One offer, one page, done properly</p>
+          <p class="price">$99</p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>3 edited Shorts/Reels from your raw clips</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Hook text + animated captions</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Custom cover for each video</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivered in 48–72 hours</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>1-page mobile-first landing page</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact / order form to your email</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SEO basics + share preview</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free hosting setup included</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivered in 3–5 days</li>
           </ul>
-          <a class="btn btn-ghost" href="mailto:mdforied30@gmail.com?subject=Paid%20Trial%20%E2%80%94%203%20Shorts%20for%20%2449">Start my trial</a>
+          <a class="btn btn-ghost" href="#order">Start with a landing page</a>
         </article>
         <article class="price-card popular reveal d1">
           <span class="popular-badge">Most popular</span>
-          <h3>Starter</h3>
-          <p class="for">For consistent posting</p>
-          <p class="price">$249<small>/month</small></p>
+          <h3>Business Website</h3><p class="for">A complete online home</p>
+          <p class="price">$249</p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>12 Shorts/Reels per month</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Captions + covers included</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Posting calendar</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Monthly performance summary</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Up to 5 sections/pages: home, services, about, gallery, contact</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact / order / booking forms</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Publish panel — post updates yourself</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SEO basics + share previews</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free hosting setup + handover guide</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivered in 5–7 days</li>
           </ul>
-          <a class="btn btn-primary" href="mailto:mdforied30@gmail.com?subject=Starter%20Pack%20%E2%80%94%20%24249%2Fmonth">Start with Starter</a>
+          <a class="btn btn-primary" href="#order">Start my website</a>
         </article>
         <article class="price-card reveal d2">
-          <h3>Growth</h3>
-          <p class="for">For brands scaling content</p>
-          <p class="price">$449<small>/month</small></p>
+          <h3>Care &amp; Content</h3><p class="for">Website + monthly content, handled</p>
+          <p class="price">$149<small>/month</small></p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>20 Shorts/Reels per month</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>4 thumbnails or social posts</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Posting calendar + captions</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Monthly report &amp; next-month plan</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Website updates &amp; small changes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>4 blog articles or updates published monthly</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>12 social post designs + captions</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Content calendar + scheduling</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Monthly summary of what was done</li>
           </ul>
-          <a class="btn btn-ghost" href="mailto:mdforied30@gmail.com?subject=Growth%20Pack%20%E2%80%94%20%24449%2Fmonth">Start with Growth</a>
+          <a class="btn btn-ghost" href="#order">Start monthly care</a>
         </article>
       </div>
-      <p class="pricing-note reveal">We never promise views or sales — nobody honestly can. We promise consistent, quality content, delivered on time, with clear communication.</p>
+      <p class="pricing-note reveal">We never promise sales or Google rankings — nobody honestly can. We promise a professional site, working forms, consistent content and clear communication, delivered on time.</p>
     </div>
   </section>
 
-  <!-- FAQ -->
   <section id="faq" style="padding-top:8px">
     <div class="wrap">
       <div class="sec-head center reveal">
@@ -545,42 +512,30 @@
         <h2>Straight answers, <span class="grad-text">before you ask</span></h2>
       </div>
       <div class="faq">
-        <details class="reveal">
-          <summary>How fast will I get my videos?</summary>
-          <p class="answer">The paid trial (3 Shorts) is delivered in 48–72 hours after we receive your footage and the 50% advance. Monthly packs follow the posting calendar we agree together, so videos arrive ahead of their post dates — not at the last minute.</p>
-        </details>
-        <details class="reveal">
-          <summary>What do I need to provide?</summary>
-          <p class="answer">Your raw footage or links to published episodes/videos, and confirmation that you own the rights to use them. Logo and brand colours help if you have them; if not, we will use a clean style that fits your niche.</p>
-        </details>
-        <details class="reveal">
-          <summary>What if I want changes?</summary>
-          <p class="answer">Every package includes two revision rounds. Send your notes on the preview — hook wording, caption fixes, pacing, cover tweaks — and we revise before final delivery.</p>
-        </details>
-        <details class="reveal">
-          <summary>How do I pay from the USA / UK / Canada / Australia?</summary>
-          <p class="answer">We accept Skrill, bank wire, or USDT (Binance). Terms are simple: 50% advance to start, 50% when you approve the finals. Exact payment details are shared on your invoice — never pay anyone who contacts you from a different address. Our only contact email is <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.</p>
-        </details>
-        <details class="reveal">
-          <summary>Do you guarantee views, followers or sales?</summary>
-          <p class="answer">No — and be careful with anyone who does. Platforms decide distribution. What we control, and commit to, is strong hooks, readable captions, consistent posting and on-time delivery. That is the part that gives good content its best chance.</p>
-        </details>
-        <details class="reveal">
-          <summary>Are the demo videos real client projects?</summary>
-          <p class="answer">No. They are honestly labelled demo projects with fictional brands, made to show our editing style. Your $49 trial exists so you can judge us on your own footage before any monthly commitment.</p>
-        </details>
+        <details class="reveal"><summary>How fast will my website be live?</summary>
+          <p class="answer">A landing page typically takes 3–5 days and a business website 5–7 days after we receive your content and the 50% advance. You check a live preview on your phone before final approval.</p></details>
+        <details class="reveal"><summary>What do I need to provide?</summary>
+          <p class="answer">Your business name, services and prices, contact details, and any logo or photos you have. No logo or text yet? We can write clean starter copy and a simple logo style as part of the project — just tell us in the form.</p></details>
+        <details class="reveal"><summary>Is hosting really free?</summary>
+          <p class="answer">Yes, honestly: we set your site up on GitHub + Netlify free tiers, which suit most small-business sites. Free tiers have usage limits (for example monthly deploy/bandwidth credits); a normal business site stays well inside them, and we design your publish panel so posting updates doesn't consume deploy credits. A custom domain (yourbusiness.com) is optional and bought by you at cost — we help connect it.</p></details>
+        <details class="reveal"><summary>Can I update the site myself?</summary>
+          <p class="answer">Yes. Business websites include a simple publish panel for news, offers and updates — write, publish, done, from your phone. Bigger design changes are covered by the Care &amp; Content plan or quoted per change.</p></details>
+        <details class="reveal"><summary>How do I pay from the USA / UK / Canada / Australia?</summary>
+          <p class="answer">We accept Skrill, bank wire, or USDT (Binance). Terms are simple: 50% advance to start, 50% when you approve the live site. Exact payment details are shared on your invoice — never pay anyone who contacts you from a different address. Our only contact email is <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.</p></details>
+        <details class="reveal"><summary>Do you guarantee sales or Google rankings?</summary>
+          <p class="answer">No — and be careful with anyone who does. What we control, and commit to, is a professional fast site, working forms, SEO basics done properly and consistent content. That is what gives your business its best chance.</p></details>
+        <details class="reveal"><summary>Is the work shown here from real clients?</summary>
+          <p class="answer">The projects shown are our own, honestly labelled — this site, its publish system and our blog. We are a new studio and will never claim demo work as client work. Judge us by the live proof you can click, and by the preview you approve before final payment.</p></details>
       </div>
     </div>
   </section>
 
-
-  <!-- LATEST UPDATES -->
   <section id="updates" style="padding-top:8px">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="kicker">Latest updates</p>
         <h2>News from <span class="grad-text">the studio</span></h2>
-        <p class="sub">New demos, offers and studio notes — published straight from our admin panel.</p>
+        <p class="sub">New work, offers and studio notes — published straight from our admin panel, the same one your site can have.</p>
       </div>
       <div class="posts-grid" id="postsGrid" aria-live="polite">
         <p class="posts-empty">Loading updates…</p>
@@ -588,13 +543,12 @@
     </div>
   </section>
 
-  <!-- ORDER / REQUEST -->
   <section id="order" style="padding-top:8px">
     <div class="wrap order-grid">
       <div class="reveal">
-        <p class="kicker">Start your trial</p>
-        <h2>Tell us about your <span class="grad-text">first 3 Shorts</span></h2>
-        <p class="sub">Send this short form and we reply by email with next steps and your invoice. 50% advance to start, 50% when you approve the finals — Skrill, bank wire or USDT.</p>
+        <p class="kicker">Start a project</p>
+        <h2>Tell us about <span class="grad-text">your business</span></h2>
+        <p class="sub">Send this short form and we reply by email with next steps and your invoice. 50% advance to start, 50% when you approve the live site — Skrill, bank wire or USDT.</p>
         <p class="form-note">Prefer email? Write to <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.</p>
       </div>
       <form class="order-form reveal" name="trial-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="orderForm">
@@ -607,33 +561,33 @@
         <div class="form-row">
           <div class="field"><label for="of-package">Package *</label>
             <select id="of-package" name="package" required>
-              <option value="Paid Trial — 3 Shorts for $49">Paid Trial — 3 Shorts for $49</option>
-              <option value="Starter — $249/month">Starter — $249/month</option>
-              <option value="Growth — $449/month">Growth — $449/month</option>
+              <option value="Landing Page — $99">Landing Page — $99</option>
+              <option value="Business Website — $249">Business Website — $249</option>
+              <option value="Care &amp; Content — $149/month">Care &amp; Content — $149/month</option>
+              <option value="Social / thumbnails / articles only">Social / thumbnails / articles only</option>
               <option value="Other / not sure yet">Other / not sure yet</option>
             </select></div>
-          <div class="field"><label for="of-niche">Your niche</label>
+          <div class="field"><label for="of-niche">Your business type</label>
             <select id="of-niche" name="niche">
-              <option>Podcaster / creator</option><option>Coach / consultant</option>
-              <option>Realtor</option><option>Local business / clinic / restaurant</option><option>Other</option>
+              <option>Local business / clinic / restaurant</option><option>Coach / consultant</option>
+              <option>Realtor</option><option>Creator / podcaster</option><option>Online shop / brand</option><option>Other</option>
             </select></div>
         </div>
-        <div class="field"><label for="of-message">Footage link + what you need *</label>
-          <textarea id="of-message" name="message" required placeholder="Paste a link to your episode/video or raw clips, and tell us your goal (e.g. 3 Shorts from my latest podcast episode)."></textarea></div>
-        <button class="btn btn-primary" type="submit" style="width:100%">Send my trial request</button>
+        <div class="field"><label for="of-message">About your business + what you need *</label>
+          <textarea id="of-message" name="message" required placeholder="What does your business do, who are your customers, and what should the site do for you? Paste links to your social pages or current site if you have them."></textarea></div>
+        <button class="btn btn-primary" type="submit" style="width:100%">Send my project request</button>
         <p class="form-note" id="formNote">We reply from mdforied30@gmail.com — never pay anyone contacting you from a different address.</p>
       </form>
     </div>
   </section>
 
-  <!-- FINAL CTA -->
   <section style="padding-top:8px">
     <div class="wrap">
       <div class="final-cta reveal">
         <p class="kicker">Ready when you are</p>
-        <h2>Send us one episode. <span class="grad-text">Get 3 Shorts back in 48–72 hours.</span></h2>
-        <p>Start with the $49 paid trial — hooks, animated captions and covers included, two revision rounds, no long contract.</p>
-        <a class="btn btn-primary" href="mailto:mdforied30@gmail.com?subject=Paid%20Trial%20%E2%80%94%203%20Shorts%20for%20%2449"><span>Start my $49 trial<small>mdforied30@gmail.com</small></span></a>
+        <h2>Your customers are searching. <span class="grad-text">Give them a site worth trusting.</span></h2>
+        <p>Start with a $99 landing page or a full $249 business website — mobile-first, forms included, two revision rounds, no long contract.</p>
+        <a class="btn btn-primary" href="#order"><span>Start my project<small>mdforied30@gmail.com</small></span></a>
       </div>
     </div>
   </section>
@@ -651,46 +605,16 @@
 </footer>
 
 <script>
-  // Duplicate marquee content for a seamless loop
-  (function(){
-    var track=document.getElementById('marqueeTrack');
-    if(track){track.innerHTML+=track.innerHTML;}
-  })();
-
-  // Sticky nav shadow
-  (function(){
-    var nav=document.querySelector('.nav');
-    function onScroll(){nav.classList.toggle('scrolled',window.scrollY>10);}
-    window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-  })();
-
-  // Reveal on scroll (disabled gracefully for reduced motion / no IO)
+  (function(){var track=document.getElementById('marqueeTrack');if(track){track.innerHTML+=track.innerHTML;}})();
+  (function(){var nav=document.querySelector('.nav');function onScroll(){nav.classList.toggle('scrolled',window.scrollY>10);}window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
   (function(){
     var items=document.querySelectorAll('.reveal');
     var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(reduced||!('IntersectionObserver' in window)){
-      items.forEach(function(el){el.classList.add('in');});return;
-    }
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
-      });
-    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    if(reduced||!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('in');});return;}
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
     items.forEach(function(el){io.observe(el);});
-    // Safety: never leave content hidden if IO misbehaves
     setTimeout(function(){items.forEach(function(el){el.classList.add('in');});},3500);
   })();
-
-  // Hero video: respect reduced motion and data saver
-  (function(){
-    var v=document.getElementById('heroVideo');if(!v)return;
-    var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var saver=navigator.connection&&navigator.connection.saveData;
-    if(reduced||saver){v.removeAttribute('autoplay');v.pause();v.setAttribute('controls','');}
-  })();
-
-
-  // Latest updates: load posts.json (published via admin.html)
   (function(){
     var grid=document.getElementById('postsGrid');if(!grid)return;
     function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -705,8 +629,6 @@
       }).join('');
     }).catch(function(){grid.innerHTML='<p class="posts-empty">Updates are taking a break — email us at mdforied30@gmail.com.</p>';});
   })();
-
-  // Order form: Netlify Forms on Netlify; mailto fallback elsewhere (e.g. GitHub Pages)
   (function(){
     var form=document.getElementById('orderForm');if(!form)return;
     var isNetlify=/netlify\.app$/.test(location.hostname)||location.hostname==='fm-digital-studio.netlify.app';
@@ -716,13 +638,12 @@
       form.addEventListener('submit',function(e){
         e.preventDefault();
         var fd=new FormData(form);
-        var subject=encodeURIComponent('Trial request — '+fd.get('package'));
-        var body=encodeURIComponent('Name: '+fd.get('name')+'\nEmail: '+fd.get('email')+'\nPackage: '+fd.get('package')+'\nNiche: '+fd.get('niche')+'\n\n'+fd.get('message'));
+        var subject=encodeURIComponent('Project request — '+fd.get('package'));
+        var body=encodeURIComponent('Name: '+fd.get('name')+'\nEmail: '+fd.get('email')+'\nPackage: '+fd.get('package')+'\nBusiness type: '+fd.get('niche')+'\n\n'+fd.get('message'));
         location.href='mailto:mdforied30@gmail.com?subject='+subject+'&body='+body;
       });
     }
   })();
-
   document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>

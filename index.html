@@ -289,6 +289,14 @@
   .lightbox figcaption{color:#dbeafe;margin-top:12px;font-size:15px}
   .lightbox .lb-close{position:absolute;top:16px;right:20px;background:#fff;color:#0f172a;border:0;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer}
   .view-full{display:inline-block;margin-top:10px;font-weight:600}
+
+  html,body{overflow-x:hidden;max-width:100%}
+  img,video{max-width:100%}
+  @media(max-width:760px){
+    .marquee{padding:14px 0}
+    .marquee-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;row-gap:10px;padding:0 14px}
+    .marquee span{font-size:.72rem;letter-spacing:.06em;gap:14px;padding-right:14px}
+  }
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>

@@ -297,6 +297,13 @@
     .marquee-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;row-gap:10px;padding:0 14px}
     .marquee span{font-size:.72rem;letter-spacing:.06em;gap:14px;padding-right:14px}
   }
+
+  .demo-filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:26px 0 8px}
+  .df-btn{background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--line);padding:11px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-size:.95rem;transition:.2s}
+  .df-btn:hover{border-color:var(--gold);color:var(--gold)}
+  .df-btn.active{background:linear-gradient(135deg,#ffd23f,#ffb703);color:#171207;border-color:transparent}
+  .df-count{text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:24px}
+  .work-card.hide{display:none}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
@@ -357,9 +364,9 @@
 
   <div class="marquee">
     <div class="marquee-track" id="marqueeTrack">
-      <span><a href="demos/restaurant.html" target="_blank" rel="noopener">Business Websites</a> <i></i></span><span><a href="demos/barbershop.html" target="_blank" rel="noopener">Landing Pages</a> <i></i></span><span><a href="#order">Contact &amp; Order Forms</a> <i></i></span>
-      <span><a href="#updates">Publish Panel</a> <i></i></span><span><a href="#work">Social Content</a> <i></i></span><span><a href="#work">YouTube Thumbnails</a> <i></i></span>
-      <span><a href="#work">Blog Articles</a> <i></i></span><span><a href="#services">SEO Basics</a> <i></i></span>
+      <span><a href="#work-website">Business Websites</a> <i></i></span><span><a href="#work-landing">Landing Pages</a> <i></i></span><span><a href="#order">Contact &amp; Order Forms</a> <i></i></span>
+      <span><a href="#updates">Publish Panel</a> <i></i></span><span><a href="#work-design">Social Content</a> <i></i></span><span><a href="#work-design">YouTube Thumbnails</a> <i></i></span>
+      <span><a href="#work-design">Blog Articles</a> <i></i></span><span><a href="#services">SEO Basics</a> <i></i></span>
     </div>
   </div>
 
@@ -416,20 +423,30 @@
         <p class="kicker">Demo gallery</p>
         <h2>Every service, <span class="grad-text">shown as a demo</span></h2>
         <p class="sub">Sample designs made by the studio to show style and quality. Fictional brands, clearly labelled DEMO — your project gets its own design.</p>
+      <div class="demo-filters" role="tablist" aria-label="Filter demos">
+        <button class="df-btn active" data-filter="all">All demos</button>
+        <button class="df-btn" data-filter="website">🌐 Websites</button>
+        <button class="df-btn" data-filter="landing">🎯 Landing pages</button>
+        <button class="df-btn" data-filter="design">🎨 Designs</button>
+      </div>
+      <p class="df-count" id="dfCount"></p>
       </div>
       <div class="grid grid-3">
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/barbershop.html" src="work/demos/landing-demo.jpg" alt="Demo barbershop landing page design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Landing page</span><h3>Barbershop booking page</h3><p>Services, price list and a Book-now button above the fold — built to turn searches into appointments.</p><a class="view-full" href="demos/barbershop.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal d1"><img class="work-img" data-open="demos/restaurant.html" src="work/demos/restaurant-demo.jpg" alt="Demo restaurant website design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Business website</span><h3>Restaurant website</h3><p>Menu, specials, hours and booking in one link you can share everywhere.</p><a class="view-full" href="demos/restaurant.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal d2"><img class="work-img" src="work/demos/social-demo.jpg" alt="Demo social media post design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Social design</span><h3>Social media post design</h3><p>Offer posts, announcements and templates matched to your brand colours.</p><a class="view-full" href="work/demos/social-demo.jpg" data-lightbox>View full design →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" src="work/demos/thumbnail-demo.jpg" alt="Demo YouTube thumbnail design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Thumbnail</span><h3>YouTube thumbnail</h3><p>Big readable hook text and one clear subject — designed to earn the click.</p><a class="view-full" href="work/demos/thumbnail-demo.jpg" data-lightbox>View full design →</a></div></article>
-        <article class="card work-card reveal d1"><img class="work-img" src="work/demos/branding-demo.jpg" alt="Demo logo and branding design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Branding</span><h3>Logo &amp; brand colours</h3><p>Logo, colour palette and templates so your business looks the same everywhere.</p><a class="view-full" href="work/demos/branding-demo.jpg" data-lightbox>View full design →</a></div></article>
-        <article class="card work-card reveal d2"><img class="work-img" src="work/demos/blog-demo.jpg" alt="Demo blog article design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Blog article</span><h3>Blog &amp; article publishing</h3><p>SEO articles written, formatted and published on schedule — like our own ToolStack Daily.</p><a class="view-full" href="work/demos/blog-demo.jpg" data-lightbox>View full design →</a></div></article>
-      <article class="card work-card reveal"><img class="work-img" data-open="demos/coach.html" src="work/demos/coach-demo.jpg" alt="Demo Fitness coach website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Coach website</span><h3>Fitness coach website</h3><p>Programs, prices and an application form that turns followers into clients.</p><a class="view-full" href="demos/coach.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/realtor.html" src="work/demos/realtor-demo.jpg" alt="Demo Real estate website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Realtor website</span><h3>Real estate website</h3><p>Listings with prices, viewing bookings and free valuation lead form.</p><a class="view-full" href="demos/realtor.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/clinic.html" src="work/demos/clinic-demo.jpg" alt="Demo Dental clinic website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Clinic website</span><h3>Dental clinic website</h3><p>Treatments with clear prices and online appointment booking.</p><a class="view-full" href="demos/clinic.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/salon.html" src="work/demos/salon-demo.jpg" alt="Demo Beauty salon website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Salon website</span><h3>Beauty salon website</h3><p>Services, price list and stylist booking in seconds.</p><a class="view-full" href="demos/salon.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/trades.html" src="work/demos/trades-demo.jpg" alt="Demo Electrician website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Trades website</span><h3>Electrician website</h3><p>Guide prices, emergency callout and free-quote form that builds trust.</p><a class="view-full" href="demos/trades.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
-        <article class="card work-card reveal"><img class="work-img" data-open="demos/podcast.html" src="work/demos/podcast-demo.jpg" alt="Demo Podcast website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Podcast website</span><h3>Podcast website</h3><p>Episode library, subscribe links and guest/sponsor form.</p><a class="view-full" href="demos/podcast.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="landing"><img class="work-img" data-open="demos/barbershop.html" src="work/demos/landing-demo.jpg" alt="Demo barbershop landing page design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Landing page</span><h3>Barbershop booking page</h3><p>Services, price list and a Book-now button above the fold — built to turn searches into appointments.</p><a class="view-full" href="demos/barbershop.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal d1" data-cat="website"><img class="work-img" data-open="demos/restaurant.html" src="work/demos/restaurant-demo.jpg" alt="Demo restaurant website design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Business website</span><h3>Restaurant website</h3><p>Menu, specials, hours and booking in one link you can share everywhere.</p><a class="view-full" href="demos/restaurant.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal d2" data-cat="design"><img class="work-img" src="work/demos/social-demo.jpg" alt="Demo social media post design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Social design</span><h3>Social media post design</h3><p>Offer posts, announcements and templates matched to your brand colours.</p><a class="view-full" href="work/demos/social-demo.jpg" data-lightbox>View full design →</a></div></article>
+        <article class="card work-card reveal" data-cat="design"><img class="work-img" src="work/demos/thumbnail-demo.jpg" alt="Demo YouTube thumbnail design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Thumbnail</span><h3>YouTube thumbnail</h3><p>Big readable hook text and one clear subject — designed to earn the click.</p><a class="view-full" href="work/demos/thumbnail-demo.jpg" data-lightbox>View full design →</a></div></article>
+        <article class="card work-card reveal d1" data-cat="design"><img class="work-img" src="work/demos/branding-demo.jpg" alt="Demo logo and branding design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Branding</span><h3>Logo &amp; brand colours</h3><p>Logo, colour palette and templates so your business looks the same everywhere.</p><a class="view-full" href="work/demos/branding-demo.jpg" data-lightbox>View full design →</a></div></article>
+        <article class="card work-card reveal d2" data-cat="design"><img class="work-img" src="work/demos/blog-demo.jpg" alt="Demo blog article design" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Blog article</span><h3>Blog &amp; article publishing</h3><p>SEO articles written, formatted and published on schedule — like our own ToolStack Daily.</p><a class="view-full" href="work/demos/blog-demo.jpg" data-lightbox>View full design →</a></div></article>
+      <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/coach.html" src="work/demos/coach-demo.jpg" alt="Demo Fitness coach website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Coach website</span><h3>Fitness coach website</h3><p>Programs, prices and an application form that turns followers into clients.</p><a class="view-full" href="demos/coach.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/realtor.html" src="work/demos/realtor-demo.jpg" alt="Demo Real estate website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Realtor website</span><h3>Real estate website</h3><p>Listings with prices, viewing bookings and free valuation lead form.</p><a class="view-full" href="demos/realtor.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/clinic.html" src="work/demos/clinic-demo.jpg" alt="Demo Dental clinic website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Clinic website</span><h3>Dental clinic website</h3><p>Treatments with clear prices and online appointment booking.</p><a class="view-full" href="demos/clinic.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/salon.html" src="work/demos/salon-demo.jpg" alt="Demo Beauty salon website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Salon website</span><h3>Beauty salon website</h3><p>Services, price list and stylist booking in seconds.</p><a class="view-full" href="demos/salon.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/trades.html" src="work/demos/trades-demo.jpg" alt="Demo Electrician website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Trades website</span><h3>Electrician website</h3><p>Guide prices, emergency callout and free-quote form that builds trust.</p><a class="view-full" href="demos/trades.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="website"><img class="work-img" data-open="demos/podcast.html" src="work/demos/podcast-demo.jpg" alt="Demo Podcast website" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Podcast website</span><h3>Podcast website</h3><p>Episode library, subscribe links and guest/sponsor form.</p><a class="view-full" href="demos/podcast.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="landing"><img class="work-img" data-open="demos/gym-landing.html" src="work/demos/gym-landing-demo.jpg" alt="Demo Gym free-trial landing page" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Landing page</span><h3>Gym free-trial landing page</h3><p>One offer, one form — free week claim page that fills a gym.</p><a class="view-full" href="demos/gym-landing.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="landing"><img class="work-img" data-open="demos/course-landing.html" src="work/demos/course-landing-demo.jpg" alt="Demo Course landing page" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Landing page</span><h3>Course landing page</h3><p>Free lesson offer, plans and curriculum for an online academy.</p><a class="view-full" href="demos/course-landing.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
+        <article class="card work-card reveal" data-cat="landing"><img class="work-img" data-open="demos/product-landing.html" src="work/demos/product-landing-demo.jpg" alt="Demo Product landing page" loading="lazy"><div class="work-body"><span class="demo-tag">Demo · Landing page</span><h3>Product landing page</h3><p>Single-product page with packs, benefits and guarantee.</p><a class="view-full" href="demos/product-landing.html" target="_blank" rel="noopener">Open full demo site →</a></div></article>
         </div>
       <p class="honest-note reveal"><strong>Honest note:</strong> we are a new studio. The projects above are our own, labelled as such — we will never present demo or own work as paid client work. We also run <strong>ToolStack Daily</strong>, our own tech blog with daily articles, as proof of our writing and publishing workflow. Your project becomes our next case study, with your permission.</p>
     </div>
@@ -702,6 +719,25 @@
   document.getElementById('lbClose').addEventListener('click',close);
   lb.addEventListener('click',function(e){if(e.target===lb)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.df-btn'),cards=document.querySelectorAll('[data-cat]'),count=document.getElementById('dfCount');
+  function apply(f){
+    var n=0;
+    cards.forEach(function(c){var show=(f==='all'||c.dataset.cat===f);c.classList.toggle('hide',!show);if(show)n++;});
+    btns.forEach(function(b){b.classList.toggle('active',b.dataset.filter===f);});
+    if(count)count.textContent=n+' demo'+(n===1?'':'s')+' — click any card to see the full design';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.filter);history.replaceState(null,'','#work-'+b.dataset.filter);});});
+  function fromHash(){
+    var m=location.hash.match(/^#work-(all|website|landing|design)$/);
+    if(m){apply(m[1]);var w=document.getElementById('work');if(w)w.scrollIntoView();}
+    else apply('all');
+  }
+  window.addEventListener('hashchange',fromHash);fromHash();
 })();
 </script>
 </body>

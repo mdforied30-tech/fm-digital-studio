@@ -402,7 +402,7 @@
           <img class="work-img" src="work/site-home.png" alt="FM Digital Studio homepage screenshot" loading="lazy">
           <div class="work-body"><span class="demo-tag">Our own live site</span>
           <h3>This website</h3>
-          <p>Designed and built by the studio: premium dark design, mobile-first, order form with email notifications, free hosting on Cloudflare + GitHub.</p>
+          <p>Designed and built by the studio: premium dark design, mobile-first, order form that opens your email app with the details filled in, free hosting on Cloudflare + GitHub.</p>
           <p style="margin-top:10px"><a href="https://fm-digital-studio.pages.dev/" target="_blank" rel="noopener">Visit live site →</a></p></div>
         </article>
         <article class="card work-card reveal d1">
@@ -565,7 +565,7 @@
         <details class="reveal"><summary>What do I need to provide?</summary>
           <p class="answer">Your business name, services and prices, contact details, and any logo or photos you have. No logo or text yet? We can write clean starter copy and a simple logo style as part of the project — just tell us in the form.</p></details>
         <details class="reveal"><summary>Is hosting really free?</summary>
-          <p class="answer">Yes, honestly: we set your site up on GitHub + Netlify free tiers, which suit most small-business sites. Free tiers have usage limits (for example monthly deploy/bandwidth credits); a normal business site stays well inside them, and we design your publish panel so posting updates doesn't consume deploy credits. A custom domain (yourbusiness.com) is optional and bought by you at cost — we help connect it.</p></details>
+          <p class="answer">Yes, honestly: we set your site up on GitHub + Cloudflare free tiers, which suit most small-business sites. Free tiers have usage limits; a normal business site stays well inside them, and we design your publish panel so posting updates doesn't need a redeploy. A custom domain (yourbusiness.com) is optional and bought by you at cost — we help connect it.</p></details>
         <details class="reveal"><summary>Can I update the site myself?</summary>
           <p class="answer">Yes. Business websites include a simple publish panel for news, offers and updates — write, publish, done, from your phone. Bigger design changes are covered by the Care &amp; Content plan or quoted per change.</p></details>
         <details class="reveal"><summary>How do I pay from the USA / UK / Canada / Australia?</summary>
@@ -679,7 +679,7 @@
   })();
   (function(){
     var form=document.getElementById('orderForm');if(!form)return;
-    var isNetlify=/netlify\.app$/.test(location.hostname)||location.hostname==='fm-digital-studio.pages.dev';
+    var isNetlify=/netlify\.app$/.test(location.hostname);
     if(!isNetlify){
       var note=document.getElementById('formNote');
       if(note)note.innerHTML='Submitting opens your email app with your project details filled in. Or write directly to <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.';

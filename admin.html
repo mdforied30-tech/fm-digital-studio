@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>FM Digital Studio — Publish Panel (FM only)</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#070b16;--card:#101830;--card2:#141e3d;--line:rgba(148,178,255,.16);--text:#f4f7ff;--muted:#a9b6d3;--gold:#ffd23f;--cyan:#4cc9f0;--red:#ff7b7b;--green:#5eeaa0;
+    --grad:linear-gradient(92deg,var(--gold),#ffb03a 45%,var(--cyan))}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(800px 500px at 85% -5%,rgba(76,201,240,.16),transparent 60%),var(--bg);color:var(--text);line-height:1.6;padding:28px 16px 60px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:1.7rem;line-height:1.2;margin-bottom:6px}
+  .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);margin-bottom:22px}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:18px}
+  .card h2{font-size:1.12rem;margin-bottom:12px}
+  label{display:block;font-size:.86rem;font-weight:800;margin:14px 0 7px}
+  input,textarea{width:100%;background:rgba(7,11,22,.65);border:1px solid var(--line);border-radius:11px;color:var(--text);padding:13px 14px;font:inherit}
+  textarea{min-height:130px;resize:vertical}
+  input:focus,textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;font-weight:800;border-radius:12px;padding:13px 22px;font-size:.96rem}
+  .btn-primary{background:var(--grad);color:#14100a;width:100%;margin-top:18px}
+  .btn-ghost{background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--line)}
+  .btn-danger{background:rgba(255,90,90,.12);color:var(--red);border:1px solid rgba(255,90,90,.4);padding:8px 14px;font-size:.84rem}
+  .btn:disabled{opacity:.55;cursor:wait}
+  .note{color:var(--muted);font-size:.9rem}
+  .note b{color:var(--text)}
+  ol{padding-left:20px;color:var(--muted);font-size:.93rem}
+  ol li{margin-bottom:6px}
+  code{background:rgba(255,255,255,.08);padding:2px 7px;border-radius:6px;font-size:.86em;word-break:break-all}
+  #status{display:none;border-radius:12px;padding:14px 16px;margin-bottom:18px;font-weight:700}
+  #status.ok{display:block;background:rgba(94,234,160,.12);border:1px solid rgba(94,234,160,.45);color:var(--green)}
+  #status.err{display:block;background:rgba(255,90,90,.12);border:1px solid rgba(255,90,90,.45);color:var(--red)}
+  .post{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  .post h3{font-size:.98rem;line-height:1.35}
+  .post p{color:var(--muted);font-size:.84rem}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  a{color:var(--gold);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Publish Panel — <span class="grad">FM Digital Studio</span></h1>
+  <p class="sub">FM-er jonno private panel. Ekhane post likhe Publish dile website-er <b>Latest updates</b> section-e auto dekhabe (GitHub commit → Netlify auto deploy, 1–2 minute).</p>
+
+  <div id="status" role="status"></div>
+
+  <div class="card">
+    <h2>1) GitHub token (ekbar setup)</h2>
+    <ol>
+      <li>GitHub-e login kore jao: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a></li>
+      <li>Token name: <code>fm-digital-studio-publish</code> · Expiration: 90 days (pore abar banate hobe)</li>
+      <li>Repository access: <b>Only select repositories</b> → <code>mdforied30-tech/fm-digital-studio</code></li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Baki sob No access.</li>
+      <li>Generate token → copy kore niche paste koro. Token sudhu tomar browser-e save thakbe, GitHub chara kothao jabe na. Kauke dio na.</li>
+    </ol>
+    <label for="token">GitHub token</label>
+    <input id="token" type="password" autocomplete="off" placeholder="github_pat_...">
+    <div class="row">
+      <button class="btn btn-ghost" id="saveToken" type="button">Token save koro</button>
+      <button class="btn btn-ghost" id="clearToken" type="button">Token muche dao</button>
+      <button class="btn btn-ghost" id="loadPosts" type="button">Post list load koro</button>
+    </div>
+    <p class="note" id="tokenState" style="margin-top:10px"></p>
+  </div>
+
+  <div class="card">
+    <h2>2) Notun post publish</h2>
+    <label for="title">Title *</label>
+    <input id="title" placeholder="e.g. New demo: realtor Reel before/after">
+    <label for="body">Post lekha *</label>
+    <textarea id="body" placeholder="Post-er lekha ekhane likho. Line break dile website-eo line break dekhabe."></textarea>
+    <label for="image">Image URL (optional)</label>
+    <input id="image" placeholder="https://... ba demos/demo-realtor-cover.jpg">
+    <button class="btn btn-primary" id="publish" type="button">Publish koro 🚀</button>
+  </div>
+
+  <div class="card">
+    <h2>3) Existing posts</h2>
+    <div id="postList"><p class="note">Token save kore “Post list load koro” chap dao.</p></div>
+  </div>
+
+  <p class="note">Security: token sudhu <code>fm-digital-studio</code> repo-r Contents permission pabe. Phone harale ba sondeho hole GitHub Settings → Developer settings theke token delete kore dio. Website: <a href="https://fm-digital-studio.netlify.app/#updates">fm-digital-studio.netlify.app/#updates</a></p>
+</div>
+
+<script>
+(function(){
+  var OWNER='mdforied30-tech',REPO='fm-digital-studio',PATH='posts.json',BRANCH='main';
+  var API='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+PATH;
+  var $=function(id){return document.getElementById(id);};
+  var statusEl=$('status');
+  function show(msg,ok){statusEl.textContent=msg;statusEl.className=ok?'ok':'err';statusEl.scrollIntoView({behavior:'smooth',block:'center'});}
+  function token(){return localStorage.getItem('fm_github_token')||'';}
+  function refreshTokenState(){
+    $('tokenState').textContent=token()?'✅ Token save ache ei browser-e.':'Token save nai — upore paste kore save koro.';
+    if(token()&&!$('token').value)$('token').placeholder='•••••••• (save kora ache)';
+  }
+  function headers(){
+    return {'Authorization':'Bearer '+token(),'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'};
+  }
+  function b64encode(str){return btoa(unescape(encodeURIComponent(str)));}
+  function b64decode(b64){return decodeURIComponent(escape(atob(b64.replace(/\n/g,''))));}
+  function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  function getPosts(){
+    return fetch(API+'?ref='+BRANCH,{headers:headers()}).then(function(r){
+      if(r.status===404)return {sha:null,data:{posts:[]}};
+      if(!r.ok)throw new Error('GitHub GET failed ('+r.status+'). Token thik ache kina check koro.');
+      return r.json().then(function(j){return {sha:j.sha,data:JSON.parse(b64decode(j.content))};});
+    });
+  }
+  function putPosts(data,sha,message){
+    var payload={message:message,content:b64encode(JSON.stringify(data,null,2)+'\n'),branch:BRANCH};
+    if(sha)payload.sha=sha;
+    return fetch(API,{method:'PUT',headers:headers(),body:JSON.stringify(payload)}).then(function(r){
+      if(!r.ok)return r.json().catch(function(){return {};}).then(function(j){throw new Error('Publish failed ('+r.status+') '+(j.message||''));});
+      return r.json();
+    });
+  }
+  function renderList(posts){
+    var el=$('postList');
+    if(!posts.length){el.innerHTML='<p class="note">Kono post nai.</p>';return;}
+    el.innerHTML=posts.map(function(p,i){
+      return '<div class="post"><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.date)+'</p></div>'+
+        '<button class="btn btn-danger" data-del="'+i+'" type="button">Delete</button></div>';
+    }).join('');
+    el.querySelectorAll('[data-del]').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var i=Number(btn.getAttribute('data-del'));
+        if(!confirm('Ei post delete korba? Website theke sore jabe.'))return;
+        btn.disabled=true;
+        getPosts().then(function(res){
+          var removed=res.data.posts.splice(i,1)[0];
+          return putPosts(res.data,res.sha,'Delete post: '+(removed?removed.title:''));
+        }).then(function(){show('✅ Post delete hoyeche. 1–2 minute-e website update hobe.',true);loadList();})
+        .catch(function(e){show('❌ '+e.message,false);btn.disabled=false;});
+      });
+    });
+  }
+  function loadList(){
+    if(!token()){show('Age token save koro.',false);return;}
+    $('postList').innerHTML='<p class="note">Load hocche…</p>';
+    getPosts().then(function(res){renderList(res.data.posts||[]);})
+      .catch(function(e){show('❌ '+e.message,false);$('postList').innerHTML='<p class="note">Load hoyni.</p>';});
+  }
+
+  $('saveToken').addEventListener('click',function(){
+    var v=$('token').value.trim();
+    if(!v){show('Token paste koro age.',false);return;}
+    localStorage.setItem('fm_github_token',v);$('token').value='';refreshTokenState();
+    show('✅ Token save hoyeche sudhu ei browser-e.',true);loadList();
+  });
+  $('clearToken').addEventListener('click',function(){
+    localStorage.removeItem('fm_github_token');refreshTokenState();show('Token muche deya hoyeche.',true);
+  });
+  $('loadPosts').addEventListener('click',loadList);
+
+  $('publish').addEventListener('click',function(){
+    var title=$('title').value.trim(),body=$('body').value.trim(),image=$('image').value.trim();
+    if(!token()){show('Age token save koro (step 1).',false);return;}
+    if(!title||!body){show('Title ar post lekha 2tai lagbe.',false);return;}
+    var btn=$('publish');btn.disabled=true;btn.textContent='Publish hocche…';
+    getPosts().then(function(res){
+      var post={title:title,date:new Date().toISOString().slice(0,10),body:body};
+      if(image)post.image=image;
+      res.data.posts=res.data.posts||[];res.data.posts.unshift(post);
+      return putPosts(res.data,res.sha,'Publish post: '+title);
+    }).then(function(){
+      show('✅ Publish hoyeche! 1–2 minute por website-er Latest updates-e dekhabe.',true);
+      $('title').value='';$('body').value='';$('image').value='';loadList();
+    }).catch(function(e){show('❌ '+e.message,false);})
+    .then(function(){btn.disabled=false;btn.textContent='Publish koro 🚀';});
+  });
+
+  refreshTokenState();
+  if(token())loadList();
+})();
+</script>
+</body>
+</html>

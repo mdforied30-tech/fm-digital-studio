@@ -361,14 +361,14 @@
       </div>
     </div>
   </div>
-
-  <div class="marquee">
-    <div class="marquee-track" id="marqueeTrack">
-      <span><a href="#work-website">Business Websites</a> <i></i></span><span><a href="#work-landing">Landing Pages</a> <i></i></span><span><a href="#order">Contact &amp; Order Forms</a> <i></i></span>
-      <span><a href="#updates">Publish Panel</a> <i></i></span><span><a href="#work-design">Social Content</a> <i></i></span><span><a href="#work-design">YouTube Thumbnails</a> <i></i></span>
-      <span><a href="#work-design">Blog Articles</a> <i></i></span><span><a href="#services">SEO Basics</a> <i></i></span>
-    </div>
+  <div class="demo-filters" style="margin:28px 0 6px" role="tablist" aria-label="Browse demos by category">
+    <button class="df-btn active" data-filter="all">All demos</button>
+    <button class="df-btn" data-filter="website">🌐 Websites</button>
+    <button class="df-btn" data-filter="landing">🎯 Landing pages</button>
+    <button class="df-btn" data-filter="design">🎨 Designs</button>
   </div>
+  <p class="df-count" style="margin-bottom:10px">Tap a category — see demos, choose your style</p>
+
 
   <section id="who">
     <div class="wrap">
@@ -731,7 +731,7 @@
     btns.forEach(function(b){b.classList.toggle('active',b.dataset.filter===f);});
     if(count)count.textContent=n+' demo'+(n===1?'':'s')+' — click any card to see the full design';
   }
-  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.filter);history.replaceState(null,'','#work-'+b.dataset.filter);});});
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.filter);history.replaceState(null,'','#work-'+b.dataset.filter);var w=document.getElementById('work');if(w)w.scrollIntoView({behavior:'smooth'});});});
   function fromHash(){
     var m=location.hash.match(/^#work-(all|website|landing|design)$/);
     if(m){apply(m[1]);var w=document.getElementById('work');if(w)w.scrollIntoView();}

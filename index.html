@@ -8,8 +8,8 @@
 <meta property="og:title" content="FM Digital Studio — Websites &amp; Digital Presence">
 <meta property="og:description" content="A professional website your customers can trust — mobile-first, fast, with contact forms and a publish panel. Landing page from $99.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://fm-digital-studio.netlify.app/">
-<meta property="og:image" content="https://fm-digital-studio.netlify.app/work/site-home.png">
+<meta property="og:url" content="https://fm-digital-studio.pages.dev/">
+<meta property="og:image" content="https://fm-digital-studio.pages.dev/work/site-home.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070b16">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd23f'/%3E%3Cstop offset='1' stop-color='%234cc9f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23070b16'/%3E%3Cpath d='M26 20l20 12-20 12z' fill='url(%23g)'/%3E%3C/svg%3E">
@@ -340,7 +340,7 @@
       </div>
       <div class="hero-visual" aria-label="Screenshot of the FM Digital Studio website in a browser frame">
         <div class="browser">
-          <div class="browser-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="browser-url">fm-digital-studio.netlify.app</span></div>
+          <div class="browser-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="browser-url">fm-digital-studio.pages.dev</span></div>
           <img src="work/site-home.png" alt="FM Digital Studio website homepage — our own live site, built by the studio">
         </div>
         <div class="float-badge badge-a">
@@ -395,8 +395,8 @@
           <img class="work-img" src="work/site-home.png" alt="FM Digital Studio homepage screenshot" loading="lazy">
           <div class="work-body"><span class="demo-tag">Our own live site</span>
           <h3>This website</h3>
-          <p>Designed and built by the studio: premium dark design, mobile-first, order form with email notifications, free hosting on Netlify + GitHub.</p>
-          <p style="margin-top:10px"><a href="https://fm-digital-studio.netlify.app/" target="_blank" rel="noopener">Visit live site →</a></p></div>
+          <p>Designed and built by the studio: premium dark design, mobile-first, order form with email notifications, free hosting on Cloudflare + GitHub.</p>
+          <p style="margin-top:10px"><a href="https://fm-digital-studio.pages.dev/" target="_blank" rel="noopener">Visit live site →</a></p></div>
         </article>
         <article class="card work-card reveal d1">
           <img class="work-img" src="work/admin-panel.png" alt="Latest updates section and order form screenshot" loading="lazy">
@@ -451,7 +451,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact / order / booking forms with email notifications</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Publish panel option — post updates yourself, free</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>SEO basics: titles, descriptions, share previews, sitemap-ready</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free hosting setup (GitHub + Netlify) explained honestly</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free hosting setup (GitHub + Cloudflare) explained honestly</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Spelling, links and layout checked before delivery</li>
           </ul>
         </article>
@@ -668,10 +668,10 @@
   })();
   (function(){
     var form=document.getElementById('orderForm');if(!form)return;
-    var isNetlify=/netlify\.app$/.test(location.hostname)||location.hostname==='fm-digital-studio.netlify.app';
+    var isNetlify=/netlify\.app$/.test(location.hostname)||location.hostname==='fm-digital-studio.pages.dev';
     if(!isNetlify){
       var note=document.getElementById('formNote');
-      if(note)note.innerHTML='This form sends through Netlify — on this mirror it opens your email app instead. Or write directly to <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.';
+      if(note)note.innerHTML='Submitting opens your email app with your project details filled in. Or write directly to <a href="mailto:mdforied30@gmail.com">mdforied30@gmail.com</a>.';
       form.addEventListener('submit',function(e){
         e.preventDefault();
         var fd=new FormData(form);

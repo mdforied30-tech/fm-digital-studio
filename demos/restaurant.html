@@ -1,40 +1,70 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Green Table — Demo Restaurant Website | FM Digital Studio</title>
-<meta name="description" content="Demo restaurant website designed by FM Digital Studio. Fictional brand.">
+<meta name="description" content="Professional demo restaurant website by FM Digital Studio. Fictional brand.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-body{background:#14201a;color:#eef7ee}
-.demo-bar{background:#ffd23f;color:#14201a;text-align:center;padding:10px;font-weight:700}.demo-bar a{color:#14201a}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:#0d1712;position:sticky;top:0}
-.logo{font-size:24px;font-weight:800;color:#bbf7d0}nav a{color:#cfe8d2;text-decoration:none;margin-left:22px}
-.btn{display:inline-block;background:#4ade80;color:#0a1e10;padding:14px 30px;border-radius:40px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.hero{padding:80px 6vw;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:linear-gradient(135deg,#14201a,#243d2a)}
-.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.05}.hero p{color:#c8e6c8;font-size:19px;margin:20px 0 28px;max-width:520px}
-.card{background:#fff;color:#1f2937;border-radius:20px;padding:28px}.card h3{margin-bottom:14px;font-size:24px}
-.row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #e5e7eb}.row b{color:#16a34a}
-section{padding:64px 6vw}h2{font-size:38px;margin-bottom:12px}.sub{color:#b7d8ba;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.dish{background:#1b2d21;border:1px solid #2f4a36;border-radius:18px;padding:26px}.dish h3{color:#bbf7d0;margin-bottom:10px}.dish p{color:#cfe8d2}.price{color:#4ade80;font-weight:800;font-size:20px;margin-top:12px}
-form{display:grid;gap:14px;max-width:560px}input,select{padding:14px;border-radius:12px;border:1px solid #35543d;background:#0d1712;color:#fff;font-size:16px}
-footer{padding:36px 6vw;background:#0d1712;color:#9db8a2;text-align:center}
-@media(max-width:760px){.hero{grid-template-columns:1fr}nav{display:none}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#101b14;color:#eef7ee;line-height:1.6}
+.demo-bar{background:linear-gradient(90deg,#ffd23f,#ffb703);color:#171207;text-align:center;padding:11px 16px;font-weight:800;font-size:14px}.demo-bar a{color:#171207}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(11,20,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid #22392a}
+.logo{font-family:"Playfair Display",serif;font-size:27px;font-weight:900;color:#bbf7d0}
+nav a{color:#cfe8d2;text-decoration:none;margin-left:24px;font-weight:600}nav a:hover{color:#4ade80}
+.btn{display:inline-block;background:linear-gradient(135deg,#4ade80,#22c55e);color:#071a0d;padding:15px 32px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;box-shadow:0 10px 30px rgba(74,222,128,.25);transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:#4ade80;border:2px solid #4ade80;box-shadow:none}
+.hero{padding:96px 6vw 84px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;background:radial-gradient(900px 500px at 85% 10%,rgba(74,222,128,.18),transparent 60%),linear-gradient(135deg,#101b14,#1d3323)}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:#4ade80;font-weight:800;font-size:13px;margin-bottom:16px}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(46px,7vw,80px);line-height:1.03}.hero h1 span{color:#4ade80}
+.hero p{color:#c9e4cb;font-size:19px;margin:22px 0 30px;max-width:540px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.badge{border:1px solid #33543d;border-radius:999px;padding:7px 14px;font-size:13px;color:#d8efdb;background:rgba(255,255,255,.03)}
+.card{background:#fff;color:#1f2937;border-radius:24px;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.card h3{font-family:"Playfair Display",serif;font-size:27px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px dashed #d1d5db}.row b{color:#16a34a}
+section{padding:78px 6vw}.wrap{max-width:1180px;margin:auto}
+h2{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,50px);margin-bottom:12px}.sub{color:#b7d8ba;margin-bottom:38px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.dish{background:linear-gradient(180deg,#1b2d21,#14241a);border:1px solid #2c4a36;border-radius:22px;padding:30px;transition:.2s}.dish:hover{transform:translateY(-5px);border-color:#4ade80}
+.dish .ic{font-size:38px;margin-bottom:14px}.dish h3{color:#bbf7d0;margin-bottom:9px;font-size:21px}.dish p{color:#cfe8d2}
+.price{color:#4ade80;font-weight:800;font-size:21px;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.step{padding:28px;border-radius:22px;background:#15241a;border:1px solid #274434}.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#4ade80;color:#071a0d;font-size:20px;margin-bottom:16px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;background:linear-gradient(135deg,#18301f,#101b14);border-radius:28px;padding:44px;border:1px solid #2c4a36}
+form{display:grid;gap:14px}input,select{padding:15px;border-radius:14px;border:1px solid #35543d;background:#0b140f;color:#fff;font-size:16px;width:100%}
+.faq details{background:#15241a;border:1px solid #274434;border-radius:16px;padding:20px 24px;margin-bottom:14px}.faq summary{font-weight:800;cursor:pointer;color:#bbf7d0}.faq p{color:#cfe8d2;margin-top:10px}
+.cta{text-align:center;background:radial-gradient(700px 320px at 50% 0,rgba(74,222,128,.20),transparent 65%),#15241a;border:1px solid #2c4a36;border-radius:28px;padding:56px 24px}
+footer{padding:40px 6vw;background:#0a130d;color:#9db8a2;text-align:center}footer a{color:#4ade80}
+@media(max-width:820px){.hero,.book{grid-template-columns:1fr}nav{display:none}.book{padding:28px}}
 </style></head><body>
 <div class="demo-bar">DEMO DESIGN by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a> — fictional brand, made to show style &amp; options</div>
-<header><div class="logo">🌿 The Green Table</div><nav><a href="#menu">Menu</a><a href="#book">Book a table</a><a href="#visit">Visit</a></nav><a class="btn" href="#book">Book a table</a></header>
-<div class="hero"><div><h1>Fresh food,<br>booked in one tap.</h1><p>Menu, hours, location and table booking — everything in one link you can share on Google, Instagram and WhatsApp.</p><a class="btn" href="#menu">See menu →</a></div>
+<header><div class="logo">🌿 The Green Table</div><nav><a href="#menu">Menu</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book a table</a></header>
+<div class="hero"><div><p class="kicker">Restaurant • Fresh &amp; local</p><h1>Fresh food,<br><span>booked in one tap.</span></h1>
+<p>Menu, specials, hours and table booking — everything in one link you can share on Google, Instagram and WhatsApp.</p>
+<a class="btn" href="#book">Book a table →</a> <a class="btn ghost" href="#menu">See menu</a>
+<div class="badges"><span class="badge">★ 4.8 guest rating</span><span class="badge">Open daily 11–10</span><span class="badge">Family friendly</span></div></div>
 <div class="card"><h3>Today's specials</h3>
-<div class="row"><span>Grilled salmon</span><b>$18</b></div><div class="row"><span>Garden salad</span><b>$12</b></div><div class="row"><span>Fresh lemonade</span><b>$6</b></div><div class="row"><span>Chocolate cake</span><b>$8</b></div>
-<p style="margin-top:16px;color:#6b7280">Open daily 11am–10pm</p></div></div>
-<section id="menu"><h2>Menu highlights</h2><p class="sub">Photos, prices and descriptions clients can browse before they visit.</p><div class="grid">
-<div class="dish"><h3>🐟 Grilled salmon</h3><p>Herb butter, seasonal greens, lemon.</p><div class="price">$18</div></div>
-<div class="dish"><h3>🥗 Garden salad</h3><p>Fresh vegetables, house dressing, seeds.</p><div class="price">$12</div></div>
-<div class="dish"><h3>🍝 Pasta of the day</h3><p>Ask your server — always made fresh.</p><div class="price">$15</div></div>
-<div class="dish"><h3>🍰 Chocolate cake</h3><p>Dark chocolate, cream, berries.</p><div class="price">$8</div></div></div></section>
-<section id="book"><h2>Book a table</h2><p class="sub">Demo booking form — on a real site this sends straight to the restaurant's email.</p>
+<div class="row"><span>Grilled salmon</span><b>$18</b></div><div class="row"><span>Garden salad</span><b>$12</b></div>
+<div class="row"><span>Fresh lemonade</span><b>$6</b></div><div class="row"><span>Chocolate cake</span><b>$8</b></div>
+<p style="margin-top:18px;color:#6b7280">Kitchen open until 9:30pm.</p><a class="btn" href="#book" style="margin-top:18px">Reserve for today →</a></div></div>
+<section id="menu"><div class="wrap"><p class="kicker">From the kitchen</p><h2>Menu highlights</h2><p class="sub">Dishes, descriptions and prices guests can browse before they visit — no PDF downloads, no outdated photos.</p><div class="grid">
+<div class="dish"><div class="ic">🐟</div><h3>Grilled salmon</h3><p>Herb butter, seasonal greens and charred lemon.</p><div class="price">$18</div></div>
+<div class="dish"><div class="ic">🥗</div><h3>Garden salad</h3><p>Crisp vegetables, house dressing, toasted seeds.</p><div class="price">$12</div></div>
+<div class="dish"><div class="ic">🍝</div><h3>Pasta of the day</h3><p>Made fresh daily — ask your server for today's sauce.</p><div class="price">$15</div></div>
+<div class="dish"><div class="ic">🍰</div><h3>Chocolate cake</h3><p>Dark chocolate, whipped cream and fresh berries.</p><div class="price">$8</div></div>
+</div></div></section>
+<section id="how" style="padding-top:0"><div class="wrap"><p class="kicker">Simple process</p><h2>Your table in three steps</h2><p class="sub">A website that turns hungry searchers into seated guests.</p><div class="steps">
+<div class="step"><b>1</b><h3>Browse the menu</h3><p>See dishes and prices before you leave home.</p></div>
+<div class="step"><b>2</b><h3>Book online</h3><p>Send the form — it lands in the restaurant's inbox instantly.</p></div>
+<div class="step"><b>3</b><h3>Arrive &amp; enjoy</h3><p>Your table is ready when you walk in.</p></div>
+</div></div></section>
+<section id="book"><div class="wrap"><div class="book"><div><p class="kicker">Reservations</p><h2>Book a table</h2><p class="sub">Demo booking form — on a real site this sends straight to the restaurant's email with name, guests and date.</p>
+<p>📍 45 Garden Road<br>🕘 Open daily, 11am–10pm<br>📞 (555) 010-3040</p></div>
 <form onsubmit="event.preventDefault();alert('Demo only — on your real site this booking goes to your email.')">
 <input placeholder="Your name" required><input placeholder="Phone or email" required>
-<select><option>2 guests</option><option>4 guests</option><option>6 guests</option><option>8+ guests</option></select>
-<input type="date"><button class="btn" type="submit">Confirm table</button></form></section>
-<section id="visit"><h2>Visit us</h2><p class="sub">45 Garden Road • Open daily 11am–10pm • (555) 010-3040</p></section>
-<footer>The Green Table — demo design by FM Digital Studio. Want one like this? <a href="https://fm-digital-studio.netlify.app/" style="color:#4ade80">fm-digital-studio.netlify.app</a></footer>
+<select><option>2 guests</option><option>4 guests</option><option>6 guests</option><option>8+ guests (group)</option></select>
+<input type="date"><button class="btn" type="submit">Confirm table →</button></form></div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><p class="kicker">Questions</p><h2>Before you visit</h2><p class="sub">Answers that remove hesitation and phone calls.</p>
+<details><summary>Do you take walk-ins?</summary><p>Yes, subject to availability — booking guarantees your table.</p></details>
+<details><summary>Can I book for a group?</summary><p>Groups of 8+ can book with the same form; we will confirm by email.</p></details>
+<details><summary>Is parking available?</summary><p>Free parking behind the restaurant, plus street parking out front.</p></details></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta"><h2>Want a website like this for your business?</h2><p class="sub" style="margin:12px auto 26px">Business websites from $249 — live in days, not months.</p><a class="btn" href="https://fm-digital-studio.netlify.app/#order">Start my project →</a></div></div></section>
+<footer>The Green Table — demo design by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a></footer>
 </body></html>

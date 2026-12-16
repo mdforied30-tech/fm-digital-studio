@@ -1,43 +1,70 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sharp Cuts Barbershop — Demo Landing Page | FM Digital Studio</title>
-<meta name="description" content="Demo barbershop landing page designed by FM Digital Studio. Fictional brand.">
+<meta name="description" content="Professional demo barbershop landing page by FM Digital Studio. Fictional brand.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-body{background:#14100b;color:#f5efe4}
-.demo-bar{background:#ffd23f;color:#14100b;text-align:center;padding:10px;font-weight:700}
-.demo-bar a{color:#14100b}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:#0c0a08;position:sticky;top:0}
-.logo{font-size:24px;font-weight:800;color:#ffd278} nav a{color:#e8ddc8;text-decoration:none;margin-left:22px}
-.btn{display:inline-block;background:#ffd23f;color:#14100b;padding:14px 30px;border-radius:40px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.hero{padding:80px 6vw;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:linear-gradient(135deg,#14100b,#2a2014)}
-.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.05}.hero h1 span{color:#ffd23f}
-.hero p{color:#d8cbb2;font-size:19px;margin:20px 0 28px;max-width:520px}
-.card{background:#1e1810;border:1px solid #3a2f1e;border-radius:20px;padding:28px}
-.card h3{color:#ffd278;margin-bottom:16px;font-size:24px}
-.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #33291a}.row b{color:#ffd23f}
-section{padding:64px 6vw} h2{font-size:38px;margin-bottom:12px}.sub{color:#cbbfa5;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.svc{background:#1e1810;border:1px solid #3a2f1e;border-radius:18px;padding:26px}.svc h3{color:#ffd278;margin-bottom:10px}.svc p{color:#d8cbb2}
-form{display:grid;gap:14px;max-width:560px}input,select,textarea{padding:14px;border-radius:12px;border:1px solid #4a3d28;background:#0f0c08;color:#fff;font-size:16px}
-footer{padding:36px 6vw;background:#0c0a08;color:#a99a7f;text-align:center}
-@media(max-width:760px){.hero{grid-template-columns:1fr}nav{display:none}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#100d09;color:#f7f1e5;line-height:1.6}
+.demo-bar{background:linear-gradient(90deg,#ffd23f,#ffb703);color:#171207;text-align:center;padding:11px 16px;font-weight:800;font-size:14px}
+.demo-bar a{color:#171207}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(12,10,8,.92);backdrop-filter:blur(10px);border-bottom:1px solid #2c2417}
+.logo{font-family:"Playfair Display",serif;font-size:27px;font-weight:900;color:#ffd278}
+nav a{color:#e9ddc6;text-decoration:none;margin-left:24px;font-weight:600}nav a:hover{color:#ffd23f}
+.btn{display:inline-block;background:linear-gradient(135deg,#ffd23f,#ffb703);color:#171207;padding:15px 32px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;box-shadow:0 10px 30px rgba(255,183,3,.25);transition:.2s}
+.btn:hover{transform:translateY(-2px)} .btn.ghost{background:transparent;color:#ffd23f;border:2px solid #ffd23f;box-shadow:none}
+.hero{position:relative;padding:96px 6vw 84px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;overflow:hidden;background:radial-gradient(900px 500px at 85% 10%,rgba(255,183,3,.20),transparent 60%),linear-gradient(135deg,#100d09,#241a0e)}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:#ffd23f;font-weight:800;font-size:13px;margin-bottom:16px}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(46px,7vw,82px);line-height:1.03}
+.hero h1 span{color:#ffd23f}.hero p{color:#ddcfb4;font-size:19px;margin:22px 0 30px;max-width:540px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.badge{border:1px solid #4a3b22;border-radius:999px;padding:7px 14px;font-size:13px;color:#e9ddc6;background:rgba(255,255,255,.03)}
+.card{background:linear-gradient(180deg,#211a10,#181209);border:1px solid #40331d;border-radius:24px;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.card h3{font-family:"Playfair Display",serif;color:#ffd278;font-size:27px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px dashed #3d301c}.row b{color:#ffd23f}
+section{padding:78px 6vw}.wrap{max-width:1180px;margin:auto}
+h2{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,50px);margin-bottom:12px}.sub{color:#cbbd9f;margin-bottom:38px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.svc{background:linear-gradient(180deg,#1d160d,#150f08);border:1px solid #382c19;border-radius:22px;padding:30px;transition:.2s}.svc:hover{transform:translateY(-5px);border-color:#ffd23f}
+.svc .ic{font-size:38px;margin-bottom:14px}.svc h3{color:#ffd278;margin-bottom:9px;font-size:21px}.svc p{color:#d8c9ab}.price{color:#ffd23f;font-weight:800;font-size:21px;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.step{padding:28px;border-radius:22px;background:#171208;border:1px solid #332817}.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#ffd23f;color:#171207;font-size:20px;margin-bottom:16px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;background:linear-gradient(135deg,#1c150b,#100d09);border-radius:28px;padding:44px;border:1px solid #382c19}
+form{display:grid;gap:14px}input,select{padding:15px;border-radius:14px;border:1px solid #4a3b22;background:#0d0a06;color:#fff;font-size:16px;width:100%}
+.faq details{background:#171208;border:1px solid #332817;border-radius:16px;padding:20px 24px;margin-bottom:14px}.faq summary{font-weight:800;cursor:pointer;color:#ffd278}.faq p{color:#d8c9ab;margin-top:10px}
+.cta{text-align:center;background:radial-gradient(700px 320px at 50% 0,rgba(255,183,3,.22),transparent 65%),#171208;border:1px solid #40331d;border-radius:28px;padding:56px 24px}
+footer{padding:40px 6vw;background:#0b0906;color:#a99a7f;text-align:center}footer a{color:#ffd23f}
+@media(max-width:820px){.hero,.book{grid-template-columns:1fr}nav{display:none}.book{padding:28px}}
 </style></head><body>
 <div class="demo-bar">DEMO DESIGN by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a> — fictional brand, made to show style &amp; options</div>
-<header><div class="logo">✂ Sharp Cuts</div><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#book">Book</a><a href="#contact">Contact</a></nav><a class="btn" href="#book">Book now</a></header>
-<div class="hero"><div><h1>Look sharp.<br><span>Book in 30 seconds.</span></h1><p>Fades, beard trims and hot-towel shaves. Walk-ins welcome — or reserve your chair online and skip the wait.</p><a class="btn" href="#book">Reserve my chair →</a> <a class="btn" style="background:transparent;color:#ffd23f;border:2px solid #ffd23f" href="#prices">See prices</a></div>
+<header><div class="logo">✂ Sharp Cuts</div><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav><a class="btn" href="#book">Book now</a></header>
+<div class="hero"><div><p class="kicker">Barbershop • Walk-ins welcome</p><h1>Look sharp.<br><span>Book in 30 seconds.</span></h1>
+<p>Precision fades, beard sculpting and hot-towel shaves — reserve your chair online and skip the wait, or just walk in.</p>
+<a class="btn" href="#book">Reserve my chair →</a> <a class="btn ghost" href="#services">See services</a>
+<div class="badges"><span class="badge">★ 5.0 rated service</span><span class="badge">Open Mon–Sat 9–8</span><span class="badge">Kids welcome</span></div></div>
 <div class="card" id="prices"><h3>Price list</h3>
-<div class="row"><span>Haircut</span><b>$25</b></div><div class="row"><span>Fade + beard</span><b>$40</b></div><div class="row"><span>Hot-towel shave</span><b>$30</b></div><div class="row"><span>Kids cut</span><b>$18</b></div>
-<p style="margin-top:16px;color:#cbbfa5">Open Mon–Sat, 9am–8pm</p></div></div>
-<section id="services"><h2>Services</h2><p class="sub">Everything a client needs to decide — clear, priced, no surprises.</p><div class="grid">
-<div class="svc"><h3>💈 Signature fade</h3><p>Consultation, precision fade, wash and styling finish.</p></div>
-<div class="svc"><h3>🧔 Beard sculpting</h3><p>Shape, line-up, hot towel and beard oil treatment.</p></div>
-<div class="svc"><h3>🪒 Hot-towel shave</h3><p>Traditional straight-razor shave with pre-shave ritual.</p></div>
-<div class="svc"><h3>👦 Kids cuts</h3><p>Patient, friendly cuts for ages 5–12.</p></div></div></section>
-<section id="book"><h2>Book your chair</h2><p class="sub">Demo booking form — on a real site this sends straight to the owner's email.</p>
+<div class="row"><span>Signature haircut</span><b>$25</b></div><div class="row"><span>Fade + beard</span><b>$40</b></div>
+<div class="row"><span>Hot-towel shave</span><b>$30</b></div><div class="row"><span>Kids cut (5–12)</span><b>$18</b></div>
+<p style="margin-top:18px;color:#cbbd9f">No hidden charges. Card &amp; cash accepted.</p><a class="btn" href="#book" style="margin-top:18px">Book this price →</a></div></div>
+<section id="services"><div class="wrap"><p class="kicker">What we do</p><h2>Services, clearly priced</h2><p class="sub">Everything a client needs to decide in seconds — what it is, what it costs, how to book.</p><div class="grid">
+<div class="svc"><div class="ic">💈</div><h3>Signature fade</h3><p>Consultation, precision fade, wash and styling finish tailored to your head shape.</p><div class="price">$25</div></div>
+<div class="svc"><div class="ic">🧔</div><h3>Beard sculpting</h3><p>Shape, sharp line-up, hot towel and premium beard oil treatment.</p><div class="price">$20</div></div>
+<div class="svc"><div class="ic">🪒</div><h3>Hot-towel shave</h3><p>Traditional straight-razor shave with the full pre-shave ritual.</p><div class="price">$30</div></div>
+<div class="svc"><div class="ic">👦</div><h3>Kids cuts</h3><p>Patient, friendly cuts for ages 5–12. First-cut certificate included.</p><div class="price">$18</div></div>
+</div></div></section>
+<section id="how" style="padding-top:0"><div class="wrap"><p class="kicker">Simple process</p><h2>Booked in three steps</h2><p class="sub">A landing page that turns Google searches into filled chairs.</p><div class="steps">
+<div class="step"><b>1</b><h3>Pick a service</h3><p>Choose from the clear price list above.</p></div>
+<div class="step"><b>2</b><h3>Choose a time</h3><p>Send the booking form — it lands in the shop's inbox instantly.</p></div>
+<div class="step"><b>3</b><h3>Walk in, sit down</h3><p>Your chair is reserved. No queue, no waiting.</p></div>
+</div></div></section>
+<section id="book"><div class="wrap"><div class="book"><div><p class="kicker">Reserve</p><h2>Book your chair</h2><p class="sub">Demo booking form — on a real site this sends straight to the owner's email with name, service and time.</p>
+<p>📍 123 Main Street<br>🕘 Mon–Sat, 9am–8pm<br>📞 (555) 010-2030</p></div>
 <form onsubmit="event.preventDefault();alert('Demo only — on your real site this booking goes to your email.')">
 <input placeholder="Your name" required><input placeholder="Phone or email" required>
-<select><option>Haircut — $25</option><option>Fade + beard — $40</option><option>Hot-towel shave — $30</option><option>Kids cut — $18</option></select>
-<input type="date"><button class="btn" type="submit">Confirm booking</button></form></section>
-<section id="contact"><h2>Visit us</h2><p class="sub">123 Main Street • Open Mon–Sat 9am–8pm • (555) 010-2030</p></section>
-<footer>Sharp Cuts Barbershop — demo design by FM Digital Studio. Want one like this? <a href="https://fm-digital-studio.netlify.app/" style="color:#ffd23f">fm-digital-studio.netlify.app</a></footer>
+<select><option>Signature haircut — $25</option><option>Fade + beard — $40</option><option>Hot-towel shave — $30</option><option>Kids cut — $18</option></select>
+<input type="date"><button class="btn" type="submit">Confirm booking →</button></form></div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><p class="kicker">Questions</p><h2>Before you book</h2><p class="sub">Answers that remove hesitation and phone calls.</p>
+<details><summary>Do I need an appointment?</summary><p>Walk-ins are welcome, but booking guarantees your chair at your time.</p></details>
+<details><summary>Can I change my booking?</summary><p>Yes — reply to the confirmation or call the shop, free of charge.</p></details>
+<details><summary>What payment do you take?</summary><p>Cash and all major cards.</p></details></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta"><h2>Want a page like this for your business?</h2><p class="sub" style="margin:12px auto 26px">Landing pages from $99 — live in days, not months.</p><a class="btn" href="https://fm-digital-studio.netlify.app/#order">Start my project →</a></div></div></section>
+<footer>Sharp Cuts Barbershop — demo design by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a></footer>
 </body></html>

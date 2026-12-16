@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Green Table — Demo Restaurant Website | FM Digital Studio</title>
+<meta name="description" content="Demo restaurant website designed by FM Digital Studio. Fictional brand.">
+<style>
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{background:#14201a;color:#eef7ee}
+.demo-bar{background:#ffd23f;color:#14201a;text-align:center;padding:10px;font-weight:700}.demo-bar a{color:#14201a}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:#0d1712;position:sticky;top:0}
+.logo{font-size:24px;font-weight:800;color:#bbf7d0}nav a{color:#cfe8d2;text-decoration:none;margin-left:22px}
+.btn{display:inline-block;background:#4ade80;color:#0a1e10;padding:14px 30px;border-radius:40px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.hero{padding:80px 6vw;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:linear-gradient(135deg,#14201a,#243d2a)}
+.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.05}.hero p{color:#c8e6c8;font-size:19px;margin:20px 0 28px;max-width:520px}
+.card{background:#fff;color:#1f2937;border-radius:20px;padding:28px}.card h3{margin-bottom:14px;font-size:24px}
+.row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #e5e7eb}.row b{color:#16a34a}
+section{padding:64px 6vw}h2{font-size:38px;margin-bottom:12px}.sub{color:#b7d8ba;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.dish{background:#1b2d21;border:1px solid #2f4a36;border-radius:18px;padding:26px}.dish h3{color:#bbf7d0;margin-bottom:10px}.dish p{color:#cfe8d2}.price{color:#4ade80;font-weight:800;font-size:20px;margin-top:12px}
+form{display:grid;gap:14px;max-width:560px}input,select{padding:14px;border-radius:12px;border:1px solid #35543d;background:#0d1712;color:#fff;font-size:16px}
+footer{padding:36px 6vw;background:#0d1712;color:#9db8a2;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav{display:none}}
+</style></head><body>
+<div class="demo-bar">DEMO DESIGN by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a> — fictional brand, made to show style &amp; options</div>
+<header><div class="logo">🌿 The Green Table</div><nav><a href="#menu">Menu</a><a href="#book">Book a table</a><a href="#visit">Visit</a></nav><a class="btn" href="#book">Book a table</a></header>
+<div class="hero"><div><h1>Fresh food,<br>booked in one tap.</h1><p>Menu, hours, location and table booking — everything in one link you can share on Google, Instagram and WhatsApp.</p><a class="btn" href="#menu">See menu →</a></div>
+<div class="card"><h3>Today's specials</h3>
+<div class="row"><span>Grilled salmon</span><b>$18</b></div><div class="row"><span>Garden salad</span><b>$12</b></div><div class="row"><span>Fresh lemonade</span><b>$6</b></div><div class="row"><span>Chocolate cake</span><b>$8</b></div>
+<p style="margin-top:16px;color:#6b7280">Open daily 11am–10pm</p></div></div>
+<section id="menu"><h2>Menu highlights</h2><p class="sub">Photos, prices and descriptions clients can browse before they visit.</p><div class="grid">
+<div class="dish"><h3>🐟 Grilled salmon</h3><p>Herb butter, seasonal greens, lemon.</p><div class="price">$18</div></div>
+<div class="dish"><h3>🥗 Garden salad</h3><p>Fresh vegetables, house dressing, seeds.</p><div class="price">$12</div></div>
+<div class="dish"><h3>🍝 Pasta of the day</h3><p>Ask your server — always made fresh.</p><div class="price">$15</div></div>
+<div class="dish"><h3>🍰 Chocolate cake</h3><p>Dark chocolate, cream, berries.</p><div class="price">$8</div></div></div></section>
+<section id="book"><h2>Book a table</h2><p class="sub">Demo booking form — on a real site this sends straight to the restaurant's email.</p>
+<form onsubmit="event.preventDefault();alert('Demo only — on your real site this booking goes to your email.')">
+<input placeholder="Your name" required><input placeholder="Phone or email" required>
+<select><option>2 guests</option><option>4 guests</option><option>6 guests</option><option>8+ guests</option></select>
+<input type="date"><button class="btn" type="submit">Confirm table</button></form></section>
+<section id="visit"><h2>Visit us</h2><p class="sub">45 Garden Road • Open daily 11am–10pm • (555) 010-3040</p></section>
+<footer>The Green Table — demo design by FM Digital Studio. Want one like this? <a href="https://fm-digital-studio.netlify.app/" style="color:#4ade80">fm-digital-studio.netlify.app</a></footer>
+</body></html>

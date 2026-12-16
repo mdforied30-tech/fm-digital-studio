@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharp Cuts Barbershop — Demo Landing Page | FM Digital Studio</title>
+<meta name="description" content="Demo barbershop landing page designed by FM Digital Studio. Fictional brand.">
+<style>
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{background:#14100b;color:#f5efe4}
+.demo-bar{background:#ffd23f;color:#14100b;text-align:center;padding:10px;font-weight:700}
+.demo-bar a{color:#14100b}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:#0c0a08;position:sticky;top:0}
+.logo{font-size:24px;font-weight:800;color:#ffd278} nav a{color:#e8ddc8;text-decoration:none;margin-left:22px}
+.btn{display:inline-block;background:#ffd23f;color:#14100b;padding:14px 30px;border-radius:40px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.hero{padding:80px 6vw;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:linear-gradient(135deg,#14100b,#2a2014)}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.05}.hero h1 span{color:#ffd23f}
+.hero p{color:#d8cbb2;font-size:19px;margin:20px 0 28px;max-width:520px}
+.card{background:#1e1810;border:1px solid #3a2f1e;border-radius:20px;padding:28px}
+.card h3{color:#ffd278;margin-bottom:16px;font-size:24px}
+.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #33291a}.row b{color:#ffd23f}
+section{padding:64px 6vw} h2{font-size:38px;margin-bottom:12px}.sub{color:#cbbfa5;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.svc{background:#1e1810;border:1px solid #3a2f1e;border-radius:18px;padding:26px}.svc h3{color:#ffd278;margin-bottom:10px}.svc p{color:#d8cbb2}
+form{display:grid;gap:14px;max-width:560px}input,select,textarea{padding:14px;border-radius:12px;border:1px solid #4a3d28;background:#0f0c08;color:#fff;font-size:16px}
+footer{padding:36px 6vw;background:#0c0a08;color:#a99a7f;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav{display:none}}
+</style></head><body>
+<div class="demo-bar">DEMO DESIGN by <a href="https://fm-digital-studio.netlify.app/">FM Digital Studio</a> — fictional brand, made to show style &amp; options</div>
+<header><div class="logo">✂ Sharp Cuts</div><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#book">Book</a><a href="#contact">Contact</a></nav><a class="btn" href="#book">Book now</a></header>
+<div class="hero"><div><h1>Look sharp.<br><span>Book in 30 seconds.</span></h1><p>Fades, beard trims and hot-towel shaves. Walk-ins welcome — or reserve your chair online and skip the wait.</p><a class="btn" href="#book">Reserve my chair →</a> <a class="btn" style="background:transparent;color:#ffd23f;border:2px solid #ffd23f" href="#prices">See prices</a></div>
+<div class="card" id="prices"><h3>Price list</h3>
+<div class="row"><span>Haircut</span><b>$25</b></div><div class="row"><span>Fade + beard</span><b>$40</b></div><div class="row"><span>Hot-towel shave</span><b>$30</b></div><div class="row"><span>Kids cut</span><b>$18</b></div>
+<p style="margin-top:16px;color:#cbbfa5">Open Mon–Sat, 9am–8pm</p></div></div>
+<section id="services"><h2>Services</h2><p class="sub">Everything a client needs to decide — clear, priced, no surprises.</p><div class="grid">
+<div class="svc"><h3>💈 Signature fade</h3><p>Consultation, precision fade, wash and styling finish.</p></div>
+<div class="svc"><h3>🧔 Beard sculpting</h3><p>Shape, line-up, hot towel and beard oil treatment.</p></div>
+<div class="svc"><h3>🪒 Hot-towel shave</h3><p>Traditional straight-razor shave with pre-shave ritual.</p></div>
+<div class="svc"><h3>👦 Kids cuts</h3><p>Patient, friendly cuts for ages 5–12.</p></div></div></section>
+<section id="book"><h2>Book your chair</h2><p class="sub">Demo booking form — on a real site this sends straight to the owner's email.</p>
+<form onsubmit="event.preventDefault();alert('Demo only — on your real site this booking goes to your email.')">
+<input placeholder="Your name" required><input placeholder="Phone or email" required>
+<select><option>Haircut — $25</option><option>Fade + beard — $40</option><option>Hot-towel shave — $30</option><option>Kids cut — $18</option></select>
+<input type="date"><button class="btn" type="submit">Confirm booking</button></form></section>
+<section id="contact"><h2>Visit us</h2><p class="sub">123 Main Street • Open Mon–Sat 9am–8pm • (555) 010-2030</p></section>
+<footer>Sharp Cuts Barbershop — demo design by FM Digital Studio. Want one like this? <a href="https://fm-digital-studio.netlify.app/" style="color:#ffd23f">fm-digital-studio.netlify.app</a></footer>
+</body></html>
